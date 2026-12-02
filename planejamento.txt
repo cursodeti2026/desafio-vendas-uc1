@@ -1,0 +1,11 @@
+1. Definir o nome do produto.
+2. Definir o preço unitário em reais.
+3. Definir a quantidade de unidades.
+4. Definir o percentual de desconto.
+5. Calcular o subtotal multiplicando preço pela quantidade.
+6. Calcular o desconto em reais: subtotal × percentual / 100.
+7. Calcular o total subtraindo o desconto do subtotal.
+8. Verificar se preço > 0, quantidade > 0 e desconto entre 0 e 100.
+9. Verificar se total ≥ 150 E quantidade ≥ 3 (frete grátis).
+10. Verificar se total ≥ 100 OU quantidade ≥ 5 (oferta especial).
+11. Exibir os dados, os cálculos e as três condições no terminal.

@@ -1,0 +1,7 @@
+Teste A: desconto de R$ 16,00; total de R$ 144,00. O pedido é válido, mas não atinge R$ 150,00 para 
+frete grátis. A oferta especial é verdadeira porque o total é ≥ R$ 100,00.
+Teste B: desconto de R$ 0,00; total de R$ 50,00. Pedido válido, mas nenhuma das condições de frete 
+ou oferta é satisfeita.
+Teste C: preço zero torna o pedido inválido. Mesmo assim, a expressão da oferta especial resulta 
+true porque a quantidade é 5. Isso demonstra que as três verificações são independentes nesta 
+atividade; não é preciso bloquear cálculos com if.
